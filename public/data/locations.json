@@ -1,0 +1,22 @@
+[
+  {
+    "id": "loc_shire",
+    "name": "The Shire",
+    "type": "region",
+    "description": "La Comarca, tierra fértil y pacífica habitada por hobbits en el oeste de la Tierra Media."
+  },
+  {
+    "id": "loc_bag_end",
+    "name": "Bag End (Bolsón Cerrado)",
+    "type": "house",
+    "region": "The Shire",
+    "description": "Casa subterránea de Bilbo Baggins, con muchas habitaciones, despensas y túneles. Escenario principal del primer capítulo."
+  },
+  {
+    "id": "loc_hobbiton",
+    "name": "Hobbiton",
+    "type": "village",
+    "region": "The Shire",
+    "description": "Aldea central de la Comarca, cercana a Bolsón Cerrado, con caminos, molinos y colinas verdes."
+  }
+]

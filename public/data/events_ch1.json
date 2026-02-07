@@ -1,0 +1,107 @@
+[
+  {
+    "id": "ev_001",
+    "day": 1,
+    "time": "09:00",
+    "location": "loc_bag_end",
+    "characters": ["char_bilbo", "char_gandalf"],
+    "event": "Gandalf visits Bilbo",
+    "quote": "“Good morning!” said Bilbo, and he meant it.",
+    "canonical": true
+  },
+  {
+    "id": "ev_002",
+    "day": 1,
+    "time": "19:00",
+    "location": "loc_bag_end",
+    "characters": ["char_gandalf"],
+    "event": "Gandalf marks the door",
+    "quote": "He scratched a queer sign on the hobbit’s beautiful green front-door.",
+    "canonical": true
+  },
+  {
+    "id": "ev_003",
+    "day": 2,
+    "time": "10:00",
+    "location": "loc_bag_end",
+    "characters": ["char_bilbo", "char_dwalin"],
+    "event": "Dwalin arrives for breakfast",
+    "quote": "“Dwalin at your service!” he said with a low bow.",
+    "canonical": true
+  },
+  {
+    "id": "ev_004",
+    "day": 2,
+    "time": "10:30",
+    "location": "loc_bag_end",
+    "characters": ["char_bilbo", "char_balin"],
+    "event": "Balin joins the gathering",
+    "canonical": true
+  },
+  {
+    "id": "ev_005",
+    "day": 2,
+    "time": "11:00",
+    "location": "loc_bag_end",
+    "characters": ["char_bilbo", "char_kili", "char_fili"],
+    "event": "Kili and Fili bring instruments",
+    "quote": "They hung up their blue hoods and took out fiddles.",
+    "canonical": true
+  },
+  {
+    "id": "ev_006",
+    "day": 2,
+    "time": "11:30",
+    "location": "loc_bag_end",
+    "characters": [
+      "char_bilbo",
+      "char_dori",
+      "char_nori",
+      "char_ori",
+      "char_oin",
+      "char_gloin",
+      "char_bifur",
+      "char_bofur",
+      "char_bombur"
+    ],
+    "event": "Bag End fills with dwarves",
+    "canonical": true
+  },
+  {
+    "id": "ev_007",
+    "day": 2,
+    "time": "18:00",
+    "location": "loc_bag_end",
+    "characters": ["char_bilbo", "char_thorin", "char_gandalf"],
+    "event": "Thorin arrives and the feast begins",
+    "canonical": true
+  },
+  {
+    "id": "ev_008",
+    "day": 2,
+    "time": "21:00",
+    "location": "loc_bag_end",
+    "characters": ["char_bilbo", "char_thorin", "char_gandalf"],
+    "event": "The dwarves sing of the Lonely Mountain",
+    "quote": "Far over the misty mountains cold, to dungeons deep and caverns old...",
+    "canonical": true
+  },
+  {
+    "id": "ev_009",
+    "day": 2,
+    "time": "22:30",
+    "location": "loc_bag_end",
+    "characters": ["char_bilbo", "char_thorin", "char_gandalf"],
+    "event": "The map and key of Erebor are unveiled",
+    "canonical": true
+  },
+  {
+    "id": "ev_010",
+    "day": 2,
+    "time": "23:59",
+    "location": "loc_bag_end",
+    "characters": ["char_bilbo"],
+    "event": "Bilbo drifts to sleep among distant songs",
+    "canonical": true
+  }
+]

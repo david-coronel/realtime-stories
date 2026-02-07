@@ -1,0 +1,100 @@
+[
+  {
+    "id": "char_bilbo",
+    "name": "Bilbo Baggins",
+    "race": "Hobbit",
+    "role": "protagonist",
+    "home": "Bag End",
+    "description": "Hobbit respetable que vive en Bolsón Cerrado. Ama la comodidad y detesta las aventuras, aunque en el fondo posee curiosidad y valor latente."
+  },
+  {
+    "id": "char_gandalf",
+    "name": "Gandalf",
+    "race": "Maia (Wizard)",
+    "role": "mentor",
+    "description": "Mago errante que incita a Bilbo a unirse a la aventura. Astuto, poderoso y enigmático."
+  },
+  {
+    "id": "char_thorin",
+    "name": "Thorin Oakenshield",
+    "race": "Dwarf",
+    "role": "leader",
+    "description": "Rey enano exiliado, descendiente de la Casa de Durin. Lidera la compañía en busca de recuperar Erebor."
+  },
+  {
+    "id": "char_balin",
+    "name": "Balin",
+    "race": "Dwarf",
+    "role": "companion",
+    "description": "Enano sabio y educado, consejero de Thorin."
+  },
+  {
+    "id": "char_dwalin",
+    "name": "Dwalin",
+    "race": "Dwarf",
+    "role": "companion",
+    "description": "Hermano de Balin, primer enano en llegar a la casa de Bilbo."
+  },
+  {
+    "id": "char_kili",
+    "name": "Kili",
+    "race": "Dwarf",
+    "role": "companion",
+    "description": "Joven enano, sobrino de Thorin, entusiasta y ágil."
+  },
+  {
+    "id": "char_fili",
+    "name": "Fili",
+    "race": "Dwarf",
+    "role": "companion",
+    "description": "Hermano de Kili, también sobrino de Thorin. Participa en las primeras canciones."
+  },
+  {
+    "id": "char_dori",
+    "name": "Dori",
+    "race": "Dwarf",
+    "role": "companion"
+  },
+  {
+    "id": "char_nori",
+    "name": "Nori",
+    "race": "Dwarf",
+    "role": "companion"
+  },
+  {
+    "id": "char_ori",
+    "name": "Ori",
+    "race": "Dwarf",
+    "role": "companion"
+  },
+  {
+    "id": "char_oin",
+    "name": "Oin",
+    "race": "Dwarf",
+    "role": "companion"
+  },
+  {
+    "id": "char_gloin",
+    "name": "Gloin",
+    "race": "Dwarf",
+    "role": "companion"
+  },
+  {
+    "id": "char_bifur",
+    "name": "Bifur",
+    "race": "Dwarf",
+    "role": "companion"
+  },
+  {
+    "id": "char_bofur",
+    "name": "Bofur",
+    "race": "Dwarf",
+    "role": "companion"
+  },
+  {
+    "id": "char_bombur",
+    "name": "Bombur",
+    "race": "Dwarf",
+    "role": "companion"
+  }
+]

@@ -1,0 +1,11 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1758372150
+icon.svg::CompressedTexture2D::8063822792645690627::1758371703::1758372151::1::::<><>::
+::res://data/::1758371889
+events.json::JSON::-1::1758371889::0::1::::<><>::
+::res://scenes/::1758371931
+Main.tscn::PackedScene::-1::1758371931::0::1::::<><>::res://scripts/Main.gd
+::res://scripts/::1758371914
+EventManager.gd::GDScript::-1::1758371896::0::1::::EventManager<>Node<>::
+HobbitClock.gd::GDScript::-1::1758371871::0::1::::HobbitClock<>Node<>::
+Main.gd::GDScript::-1::1758371963::0::1::::<>Control<>::
